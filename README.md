@@ -9,8 +9,8 @@ Cuento con **4 años de experiencia** transformando lógica de negocio compleja 
 ## 🌱 Mi proyecto actual: Wealth Management SaaS
 Estoy desarrollando una aplicación de gestión patrimonial diseñada para el alto rendimiento y la escalabilidad.
 * **Backend:** Arquitectura Web API desacoplada bajo **.NET 10**, priorizando la modularidad y el rendimiento.
-* **Frontend:** - Interfaz reactiva con **Angular 21** implementando **Signals** para una reactividad granular y eficiente.
-* **Data Core:** - Motores de cálculo de P&L en tiempo real y optimización de persistencia con **Entity Framework Core**, garantizando consultas eficientes y un acceso a datos optimizado sobre **SQL Server**.
+* **Frontend:** Interfaz reactiva con **Angular 21** implementando **Signals** para una reactividad granular y eficiente.
+* **Data Core:** Motores de cálculo de P&L en tiempo real y optimización de persistencia con **Entity Framework Core**, garantizando consultas eficientes y un acceso a datos optimizado sobre **SQL Server**.
 
 ---
 
